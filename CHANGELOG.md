@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12
+
+- 2026-12-12: Add tests for the SHAP summary writer in explainability.py: missing-dependency guard, models without coefficients, standardised inputs and output path, and the warning when the explainer fails.
+
 ## 2026-11-03
 
 - 2026-11-03: Machine names in four committed records replaced with board labels (rtx-5090-workstation, jetson-agx-thor); thread_comparison.json keeps the as-measured hashes and adds the scrubbed ones.
