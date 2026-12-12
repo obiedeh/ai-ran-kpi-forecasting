@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12
+
+- 2026-12-12: Add CLI tests: top-level and forecast help, argument errors and defaults, a forecast run on the shipped sample data, and synthetic telemetry generation.
+
 ## 2026-11-03
 
 - 2026-11-03: Machine names in four committed records replaced with board labels (rtx-5090-workstation, jetson-agx-thor); thread_comparison.json keeps the as-measured hashes and adds the scrubbed ones.
