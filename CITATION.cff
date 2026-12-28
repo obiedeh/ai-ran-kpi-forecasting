@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. If you use the Telecom Italia MI benchmark results, please also cite the dataset listed under references."
+type: software
+title: "ai-ran-kpi-forecasting: AI-native telecom forecasting and operational intelligence for AI-RAN and edge infrastructure"
+authors:
+  - family-names: Edeh
+    given-names: Obinna
+repository-code: "https://github.com/obiedeh/ai-ran-kpi-forecasting"
+license: MIT
+version: 1.0.0
+date-released: 2026-05-21
+keywords:
+  - telecom
+  - AI-RAN
+  - KPI forecasting
+  - time series
+references:
+  - type: data
+    title: "Telecommunications - SMS, Call, Internet - MI"
+    authors:
+      - name: "Telecom Italia"
+    year: 2015
+    version: "1.3"
+    publisher:
+      name: "Harvard Dataverse"
+    doi: 10.7910/DVN/EGZHFV
+    url: "https://doi.org/10.7910/DVN/EGZHFV"
+    license: ODbL-1.0
