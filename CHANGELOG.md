@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12
+
+- 2026-12-12: Add CITATION.cff citing the software (v1.0.0) and the Telecom Italia "Telecommunications - SMS, Call, Internet - MI" dataset (doi:10.7910/DVN/EGZHFV, Harvard Dataverse) used by the benchmark.
+
 ## 2026-11-03
 
 - 2026-11-03: Machine names in four committed records replaced with board labels (rtx-5090-workstation, jetson-agx-thor); thread_comparison.json keeps the as-measured hashes and adds the scrubbed ones.
