@@ -3,6 +3,7 @@
 ## 2026-12-12
 
 - 2026-12-12: Add tests for the SHAP summary writer in explainability.py: missing-dependency guard, models without coefficients, standardised inputs and output path, and the warning when the explainer fails.
+- 2026-12-12: Add CITATION.cff citing the software (v1.0.0) and the Telecom Italia "Telecommunications - SMS, Call, Internet - MI" dataset (doi:10.7910/DVN/EGZHFV, Harvard Dataverse) used by the benchmark.
 
 ## 2026-11-03
 
